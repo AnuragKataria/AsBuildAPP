@@ -14,7 +14,6 @@ public class NetworkTicketActivity extends BaseActivity {
 
     DrawerLayout drawerLayout;
     Toolbar toolbar;
-    NavigationView navigationView;
     ImageView closeBtn;
     TabLayout tabLayout;
 

@@ -10,6 +10,7 @@ import android.widget.TextView;
 
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.rbtapp.Measurement;
 import com.example.rbtapp.NetworkTicketActivity;
 import com.example.rbtapp.R;
 
@@ -51,6 +52,9 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
                 Intent intent = new Intent(context, NetworkTicketActivity.class);
                 context.startActivity(intent);
 
+            }else if(position == 1){
+                Intent intent = new Intent(context, Measurement.class);
+                context.startActivity(intent);
             }
 
         });

@@ -54,6 +54,14 @@
         <activity android:name=".CreateMeasurement"
             android:theme="@style/AppTheme"/>
 
+        <activity android:name=".NetworkLayerActivity"
+            android:theme="@style/AppTheme"/>
+
+        <activity android:name=".UploadActivity"
+            android:theme="@style/AppTheme"/>
+
+        <activity android:name=".CableBlowing"
+            android:theme="@style/AppTheme"/>
 
 
 </application>

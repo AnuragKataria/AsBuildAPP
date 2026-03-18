@@ -16,6 +16,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.example.rbtapp.BaseActivity;
 import com.example.rbtapp.LoginActivity;
 import com.example.rbtapp.R;
+import com.example.rbtapp.UploadActivity;
 import com.example.rbtapp.model.Module;
 import com.example.rbtapp.model.ModuleAdapter;
 import com.google.android.material.navigation.NavigationView;
@@ -29,13 +30,14 @@ public class HomePage extends BaseActivity {
     LinearLayout logout;
     Toolbar toolbar;
     RecyclerView recyclerView;
-    ImageView closeBtn;
+    ImageView closeBtn,uploadBtn;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
+        uploadBtn = findViewById(R.id.uploadBtn);
         toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         logout = findViewById(R.id.menuLogout);
@@ -45,6 +47,12 @@ public class HomePage extends BaseActivity {
         getSupportActionBar().setTitle("Network Access");
 
         List<Module> list = new ArrayList<>();
+
+
+        uploadBtn.setOnClickListener(v -> {
+            Intent intent = new Intent(HomePage.this, UploadActivity.class);
+            startActivity(intent);
+        });
 
         closeBtn.setOnClickListener(v -> {
             drawerLayout.closeDrawers();

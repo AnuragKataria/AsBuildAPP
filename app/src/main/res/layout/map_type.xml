@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- HEADER -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#EEEEEE"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:gravity="center_vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleMap"
+            android:text="Map"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Close Button -->
+        <ImageView
+            android:id="@+id/maptypeclose"
+            android:src="@drawable/ic_close_24"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:tint="#555"/>
+    </RelativeLayout>
+
+    <TextView
+        android:text="Map Type"
+        android:textColor="#888"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- GRID -->
+    <GridLayout
+        android:columnCount="3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Default -->
+        <LinearLayout
+            android:id="@+id/typeDefault"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:src="@drawable/defaultmap"
+                android:layout_width="100dp"
+                android:layout_height="100dp"/>
+
+            <TextView android:text="Default"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Satellite -->
+        <LinearLayout
+            android:id="@+id/typeSatellite"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:src="@drawable/satellite"
+                android:layout_width="100dp"
+                android:layout_height="100dp"/>
+
+            <TextView android:text="Satellite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Hybrid -->
+        <LinearLayout
+            android:id="@+id/typeHybrid"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:src="@drawable/hybrid"
+                android:layout_width="100dp"
+                android:layout_height="100dp"/>
+
+            <TextView android:text="Hybrid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Terrain -->
+        <LinearLayout
+            android:id="@+id/typeTerrain"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:src="@drawable/terrain"
+                android:layout_width="100dp"
+                android:layout_height="100dp"/>
+
+            <TextView android:text="Terrain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- No Map -->
+        <LinearLayout
+            android:id="@+id/typeNone"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_margin="8dp">
+
+            <ImageView
+                android:src="@drawable/nomap"
+                android:layout_width="100dp"
+                android:layout_height="100dp"/>
+
+            <TextView android:text="No Map"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </GridLayout>
+
+    <TextView
+        android:text="Map details"
+        android:textColor="#888"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Traffic -->
+    <LinearLayout
+        android:id="@+id/typeTraffic"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:src="@drawable/traffic"
+            android:layout_width="100dp"
+            android:layout_height="100dp"/>
+
+        <TextView android:text="Traffic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>

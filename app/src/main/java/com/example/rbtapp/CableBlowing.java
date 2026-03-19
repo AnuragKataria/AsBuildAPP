@@ -10,7 +10,6 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import android.widget.Spinner;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
@@ -56,7 +55,7 @@ public class CableBlowing extends BaseActivity implements OnMapReadyCallback {
         setSupportActionBar(toolbar);
 
         btnstrtsplit.setOnClickListener(v -> {
-            View view = getLayoutInflater().inflate(R.layout.bottom_split_options, null);
+            View view = getLayoutInflater().inflate(R.layout.cableblowing_bottom_split_options, null);
             BottomSheetDialog dialog = new BottomSheetDialog(this);
             dialog.setContentView(view);
             dialog.show();
@@ -81,7 +80,7 @@ public class CableBlowing extends BaseActivity implements OnMapReadyCallback {
         });
 
         btnendsplit.setOnClickListener(v -> {
-            View view = getLayoutInflater().inflate(R.layout.bottom_split_options, null);
+            View view = getLayoutInflater().inflate(R.layout.cableblowing_bottom_split_options, null);
             BottomSheetDialog dialog = new BottomSheetDialog(this);
             dialog.setContentView(view);
             dialog.show();
@@ -248,7 +247,5 @@ public class CableBlowing extends BaseActivity implements OnMapReadyCallback {
         // Enable built-in compass
         mMap.getUiSettings().setCompassEnabled(true);
 
-        // Enable zoom controls (optional)
-        mMap.getUiSettings().setZoomControlsEnabled(true);
     }
 }

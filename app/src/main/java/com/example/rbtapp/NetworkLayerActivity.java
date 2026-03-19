@@ -14,7 +14,7 @@ public class NetworkLayerActivity extends AppCompatActivity {
     TextView pBox,aBox,dBox,lBox;
     Button btnCancel,btnApply;
     String type;
-    LinearLayout listmeasurementContainer,listcableContainer;
+    LinearLayout listmeasurementContainer,listcableContainer,listnetworkContainer,containerFilters;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -30,11 +30,16 @@ public class NetworkLayerActivity extends AppCompatActivity {
         btnApply = findViewById(R.id.btnApply);
         listcableContainer = findViewById(R.id.listcableContainer);
         listmeasurementContainer = findViewById(R.id.listmeasurementContainer);
+        listnetworkContainer = findViewById(R.id.listnetworkContainer);
+        containerFilters = findViewById(R.id.containerFilters);
 
         if ("cable".equals(type)) {
             listcableContainer.setVisibility(View.VISIBLE);
-        } else {
+        } else if ("measurement".equals(type)) {
             listmeasurementContainer.setVisibility(View.VISIBLE);
+        }else if ("network".equals(type)){
+            listnetworkContainer.setVisibility(View.VISIBLE);
+            containerFilters.setVisibility(View.GONE);
         }
 
         btnApply.setOnClickListener(v -> {

@@ -12,6 +12,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.rbtapp.CableBlowing;
 import com.example.rbtapp.Measurement;
+import com.example.rbtapp.NetworkManager;
 import com.example.rbtapp.NetworkTicketActivity;
 import com.example.rbtapp.R;
 
@@ -58,6 +59,9 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
                 context.startActivity(intent);
             }else if(position == 2){
                 Intent intent = new Intent(context, CableBlowing.class);
+                context.startActivity(intent);
+            }else if(position == 3){
+                Intent intent = new Intent(context, NetworkManager.class);
                 context.startActivity(intent);
             }
 

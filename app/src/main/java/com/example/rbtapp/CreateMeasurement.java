@@ -231,7 +231,5 @@ public class CreateMeasurement extends BaseActivity implements OnMapReadyCallbac
         // Enable built-in compass
         mMap.getUiSettings().setCompassEnabled(true);
 
-        // Enable zoom controls (optional)
-        mMap.getUiSettings().setZoomControlsEnabled(true);
     }
 }

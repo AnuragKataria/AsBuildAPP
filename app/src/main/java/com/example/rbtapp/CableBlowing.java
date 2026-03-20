@@ -210,7 +210,7 @@ public class CableBlowing extends BaseActivity implements OnMapReadyCallback {
 
         if (getSupportActionBar() != null) {
             getSupportActionBar().setTitle("Create Measurement");
-            getSupportActionBar().setDisplayHomeAsUpEnabled(true); // 👈 THIS SHOWS BACK ARROW
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
         }
 
         SupportMapFragment mapFragment =

@@ -1,0 +1,30 @@
+package com.example.rbtapp;
+
+import android.os.Bundle;
+import android.widget.TextView;
+
+import androidx.appcompat.widget.Toolbar;
+
+public class OfflineFeature extends BaseActivity{
+
+    Toolbar toolbar;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_offline_feature);
+        setSupportActionBar(toolbar);
+
+        toolbar = findViewById(R.id.toolbar);
+
+
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+        }
+    }
+    @Override
+    public boolean onSupportNavigateUp() {
+        onBackPressed();
+        return true;
+    }
+}

@@ -73,6 +73,9 @@
         <activity android:name=".ExportReport"
             android:theme="@style/AppTheme"/>
 
+        <activity android:name=".AppInfoActivity"
+            android:theme="@style/AppTheme"/>
+
 
 </application>
 

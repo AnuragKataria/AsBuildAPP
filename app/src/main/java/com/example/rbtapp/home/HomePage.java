@@ -31,12 +31,14 @@ public class HomePage extends BaseActivity {
     Toolbar toolbar;
     RecyclerView recyclerView;
     ImageView closeBtn,uploadBtn;
+    String status;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
+        status = getIntent().getStringExtra("status");
         uploadBtn = findViewById(R.id.uploadBtn);
         toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
@@ -45,6 +47,7 @@ public class HomePage extends BaseActivity {
         closeBtn = findViewById(R.id.closeDrawer);
         recyclerView = findViewById(R.id.moduleRecycler);
         getSupportActionBar().setTitle("Network Access");
+        setupDrawer();
 
         List<Module> list = new ArrayList<>();
 
@@ -75,10 +78,15 @@ public class HomePage extends BaseActivity {
         drawerLayout.addDrawerListener(toggle);
         toggle.syncState();
 
-        list.add(new Module("Network Tickets","for network tickets"));
-        list.add(new Module("Measurement","for measurement"));
-        list.add(new Module("Cable Blowing","Cable Blowing"));
-        list.add(new Module("Network Manager","For network manager"));
+        if ("online".equals(status)) {
+            list.add(new Module("Network Tickets", "for network tickets"));
+            list.add(new Module("Measurement", "for measurement"));
+            list.add(new Module("Cable Blowing", "Cable Blowing"));
+            list.add(new Module("Network Manager", "For network manager"));
+        }else{
+            list.add(new Module("Network Tickets", "for network tickets"));
+            list.add(new Module("Network Manager", "For network manager"));
+        }
 
         ModuleAdapter adapter = new ModuleAdapter(this,list);
 

@@ -29,6 +29,7 @@ public class NetworkTicketActivity extends BaseActivity {
         drawerLayout = findViewById(R.id.drawerLayout);
         tabLayout = findViewById(R.id.tabLayout);
         getSupportActionBar().setTitle("Network Tickets");
+        setupDrawer();
 
         tabLayout.addTab(tabLayout.newTab().setText("Assigned"));
         tabLayout.addTab(tabLayout.newTab().setText("InProgress"));

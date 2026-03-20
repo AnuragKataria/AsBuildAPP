@@ -28,6 +28,7 @@ public class Measurement extends BaseActivity{
         drawerLayout = findViewById(R.id.drawerLayout);
         startBtn = findViewById(R.id.startBtn);
         getSupportActionBar().setTitle("Measurement");
+        setupDrawer();
 
         closeBtn.setOnClickListener(v -> {
             drawerLayout.closeDrawers();

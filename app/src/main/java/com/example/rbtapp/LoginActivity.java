@@ -47,6 +47,7 @@ public class LoginActivity extends BaseActivity {
 //                }else
 //                {
                     Intent intent = new Intent(LoginActivity.this, HomePage.class);
+                    intent.putExtra("status", "online");
                     startActivity(intent);
 
                     finish();

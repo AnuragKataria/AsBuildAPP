@@ -41,6 +41,7 @@ public class NetworkManager extends BaseActivity{
         bottomNav = findViewById(R.id.bottomNav);
         closeBtn = findViewById(R.id.closeDrawer);
         setSupportActionBar(toolbar);
+        setupDrawer();
 
         bottomNav.setOnItemSelectedListener(item -> {
 

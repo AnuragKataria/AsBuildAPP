@@ -47,20 +47,18 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
 
         holder.itemView.setOnClickListener(v -> {
 
-//            better approach
-//            if(m.getTitle().equals("Network Tickets")){
-            if(position == 0){
+            if(m.getTitle().equals("Network Tickets")){
 
                 Intent intent = new Intent(context, NetworkTicketActivity.class);
                 context.startActivity(intent);
 
-            }else if(position == 1){
+            }else if(m.getTitle().equals("Measurement")){
                 Intent intent = new Intent(context, Measurement.class);
                 context.startActivity(intent);
-            }else if(position == 2){
+            }else if(m.getTitle().equals("Cable Blowing")){
                 Intent intent = new Intent(context, CableBlowing.class);
                 context.startActivity(intent);
-            }else if(position == 3){
+            }else if(m.getTitle().equals("Network Manager")){
                 Intent intent = new Intent(context, NetworkManager.class);
                 context.startActivity(intent);
             }

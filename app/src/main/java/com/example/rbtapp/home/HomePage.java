@@ -88,7 +88,7 @@ public class HomePage extends BaseActivity {
             list.add(new Module("Network Manager", "For network manager"));
         }
 
-        ModuleAdapter adapter = new ModuleAdapter(this,list);
+        ModuleAdapter adapter = new ModuleAdapter(this,list,status);
 
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
         recyclerView.setAdapter(adapter);

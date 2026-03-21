@@ -5,7 +5,7 @@ import android.content.SharedPreferences;
 
 public class GeneralSharedPreferences {
 
-        private static final String PREF_NAME = "rbtapp";
+        private static final String PREF_NAME = "asbuild";
         private static GeneralSharedPreferences instance;
         private SharedPreferences sharedPreferences;
         private SharedPreferences.Editor editor;

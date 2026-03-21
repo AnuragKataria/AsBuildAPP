@@ -4,7 +4,9 @@
     android:layout_width="280dp"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FFFFFF">
+    android:background="#FFFFFF"
+    android:clickable="true"
+    android:focusable="true">
 
     <!-- HEADER -->
     <RelativeLayout
@@ -65,7 +67,7 @@
         android:layout_height="wrap_content">
 
         <ImageView
-            android:src="@android:drawable/ic_menu_view"
+            android:src="@drawable/ic_home_24"
             android:layout_width="24dp"
             android:layout_height="24dp"/>
 
@@ -87,7 +89,7 @@
         android:layout_height="wrap_content">
 
         <ImageView
-            android:src="@android:drawable/ic_menu_info_details"
+            android:src="@drawable/ic_info_outline_24"
             android:layout_width="24dp"
             android:layout_height="24dp"/>
 
@@ -108,7 +110,7 @@
         android:layout_height="wrap_content">
 
         <ImageView
-            android:src="@android:drawable/ic_menu_manage"
+            android:src="@drawable/ic_cloud_off_24"
             android:layout_width="24dp"
             android:layout_height="24dp"/>
 

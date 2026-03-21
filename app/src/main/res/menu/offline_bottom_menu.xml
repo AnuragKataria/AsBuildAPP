@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mapview"
+        android:icon="@drawable/ic_map_24"
+        android:title="Map View"/>
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/ic_search_24"
+        android:title="Search"/>
+
+    <item
+        android:id="@+id/history"
+        android:icon="@drawable/ic_history_24"
+        android:title="History"/>
+
+    <item
+        android:id="@+id/more"
+        android:icon="@drawable/ic_menu_24"
+        android:title="More"/>
+
+</menu>

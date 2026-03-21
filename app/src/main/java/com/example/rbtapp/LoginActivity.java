@@ -7,6 +7,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
 
+import com.example.rbtapp.generalpref.GeneralSharedPreferences;
 import com.example.rbtapp.home.HomePage;
 
 import retrofit2.Call;
@@ -46,8 +47,11 @@ public class LoginActivity extends BaseActivity {
 //                    return; // Stop execution if fields are empty
 //                }else
 //                {
+                    String status = GeneralSharedPreferences
+                        .getInstance(getApplicationContext())
+                        .getString("status");
                     Intent intent = new Intent(LoginActivity.this, HomePage.class);
-                    intent.putExtra("status", "online");
+                    intent.putExtra("status", status);
                     startActivity(intent);
 
                     finish();

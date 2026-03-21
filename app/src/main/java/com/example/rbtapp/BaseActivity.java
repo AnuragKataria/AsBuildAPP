@@ -1,6 +1,7 @@
 package com.example.rbtapp;
 
 // BaseActivity.java
+
 import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
@@ -14,13 +15,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.view.GravityCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 
+import com.example.rbtapp.generalpref.GeneralSharedPreferences;
 import com.example.rbtapp.home.HomePage;
 
 public abstract class BaseActivity extends AppCompatActivity {
 
     private ProgressDialog progressDialog;
     protected DrawerLayout drawerLayout;
-    LinearLayout menuHome,menuAppInfo,logout;
+    LinearLayout menuHome, menuAppInfo, logout;
     ImageView closeBtn;
     CheckBox offlineCheck;
 
@@ -58,24 +60,45 @@ public abstract class BaseActivity extends AppCompatActivity {
 
         offlineCheck.setOnClickListener(v -> {
 
-            if(offlineCheck.isChecked()){
-                Intent intent = new Intent(this, HomePage.class);
-                intent.putExtra("status", "offline");
-                startActivity(intent);
-            }else {
-                Intent intent = new Intent(this, HomePage.class);
-                intent.putExtra("status", "online");
-                startActivity(intent);
-            }
+            boolean isChecked = offlineCheck.isChecked();
+
+            GeneralSharedPreferences.getInstance(getApplicationContext()).saveString("status", isChecked ? "offline" : "online");
+
+            Intent intent = new Intent(this, HomePage.class);
+            intent.putExtra("status", isChecked ? "offline" : "online");
+            startActivity(intent);
 
         });
 
+        String status = GeneralSharedPreferences
+                .getInstance(getApplicationContext())
+                .getString("status");
+
+        if ("offline".equals(status)) {
+            offlineCheck.setChecked(true);
+        } else {
+            offlineCheck.setChecked(false);
+        }
+
+    }
+
+    public void showAlert(String title, String message, String buttonText, Runnable onClick) {
+        new androidx.appcompat.app.AlertDialog.Builder(this)
+                .setTitle(title)
+                .setMessage(message)
+                .setCancelable(false)
+                .setPositiveButton(buttonText, (dialog, which) -> {
+                    dialog.dismiss();
+                    if (onClick != null) onClick.run();
+                })
+                .show();
     }
 
 
     /**
      * Shows the loading dialog with a custom message.
      * Must be called on the Main (UI) thread.
+     *
      * @param message The text to display in the dialog.
      */
     public void showLoading(String message) {

@@ -89,6 +89,11 @@
                 android:textColor="#333333"
                 android:layout_marginStart="16dp"/>
         </LinearLayout>
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"/>
 
         <LinearLayout
             android:id="@+id/downnetwork"
@@ -117,6 +122,12 @@
                 android:layout_marginStart="16dp"/>
         </LinearLayout>
 
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"/>
+
         <LinearLayout
             android:id="@+id/downnetworktic"
             android:layout_width="match_parent"
@@ -143,6 +154,12 @@
                 android:textColor="#333333"
                 android:layout_marginStart="16dp"/>
         </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"/>
 
         <LinearLayout
             android:id="@+id/syncnetwork"

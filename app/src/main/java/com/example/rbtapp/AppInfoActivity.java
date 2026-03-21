@@ -15,10 +15,10 @@ public class AppInfoActivity extends BaseActivity{
 
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_app_info);
-        setSupportActionBar(toolbar);
 
         toolbar = findViewById(R.id.toolbar);
         appinfo = findViewById(R.id.appinfo);
+        setSupportActionBar(toolbar);
 
         appinfo.setText("Smart Inventory is a mobile application for providing network solutions. It is designed for mobile workforce and provides an optimized and smart user interface for users to access and update network data from their mobile devices towards developing a planned and efficient notwork solutions.");
 

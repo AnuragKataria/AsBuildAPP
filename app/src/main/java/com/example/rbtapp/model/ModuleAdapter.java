@@ -15,6 +15,8 @@ import com.example.rbtapp.Measurement;
 import com.example.rbtapp.NetworkManager;
 import com.example.rbtapp.NetworkTicketActivity;
 import com.example.rbtapp.R;
+import com.example.rbtapp.offlineNetworkManager;
+import com.example.rbtapp.offlineNetworkTicketActivity;
 
 import java.util.List;
 
@@ -22,10 +24,12 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
 
     Context context;
     List<Module> list;
+    String status;
 
-    public ModuleAdapter(Context context, List<Module> list){
+    public ModuleAdapter(Context context, List<Module> list, String status){
         this.context = context;
         this.list = list;
+        this.status = status;
     }
 
     @Override
@@ -49,8 +53,13 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
 
             if(m.getTitle().equals("Network Tickets")){
 
-                Intent intent = new Intent(context, NetworkTicketActivity.class);
-                context.startActivity(intent);
+                if ("online".equals(status)) {
+                    Intent intent = new Intent(context, NetworkTicketActivity.class);
+                    context.startActivity(intent);
+                }else{
+                    Intent intent = new Intent(context, offlineNetworkTicketActivity.class);
+                    context.startActivity(intent);
+                }
 
             }else if(m.getTitle().equals("Measurement")){
                 Intent intent = new Intent(context, Measurement.class);
@@ -59,8 +68,14 @@ public class ModuleAdapter extends RecyclerView.Adapter<ModuleAdapter.ViewHolder
                 Intent intent = new Intent(context, CableBlowing.class);
                 context.startActivity(intent);
             }else if(m.getTitle().equals("Network Manager")){
-                Intent intent = new Intent(context, NetworkManager.class);
-                context.startActivity(intent);
+
+                if ("online".equals(status)) {
+                    Intent intent = new Intent(context, NetworkManager.class);
+                    context.startActivity(intent);
+                }else{
+                    Intent intent = new Intent(context, offlineNetworkManager.class);
+                    context.startActivity(intent);
+                }
             }
 
         });

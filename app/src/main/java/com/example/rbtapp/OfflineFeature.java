@@ -13,9 +13,9 @@ public class OfflineFeature extends BaseActivity{
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_offline_feature);
-        setSupportActionBar(toolbar);
 
         toolbar = findViewById(R.id.toolbar);
+        setSupportActionBar(toolbar);
 
 
         if (getSupportActionBar() != null) {
